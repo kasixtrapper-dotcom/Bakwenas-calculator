@@ -1,0 +1,11 @@
+
+{
+    "name": "Bakwenas Calculator",
+    "short_name": "Bakwenas",
+    "description": "Your personal calculator",
+    "start_url": "./index.html",
+    "display": "standalone",
+    "background_color": "#080808",
+    "theme_color": "#080808",
+    "orientation": "portrait"
+}
