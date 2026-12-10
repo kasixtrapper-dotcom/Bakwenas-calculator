@@ -1,11 +1,23 @@
-
 {
-    "name": "Bakwenas Calculator",
-    "short_name": "Bakwenas",
-    "description": "Your personal calculator",
-    "start_url": "./index.html",
-    "display": "standalone",
-    "background_color": "#080808",
-    "theme_color": "#080808",
-    "orientation": "portrait"
+  "id": "com.morakamokoena.bakwenascalculator",
+  "name": "Moraka Mokoena Ltd (Pty) - Bakwenas Calculator",
+  "short_name": "Bakwenas",
+  "description": "A smart, simple calculator developed by Moraka Mokoena Ltd (Pty).",
+  "start_url": "./index.html",
+  "display": "standalone",
+  "background_color": "#080808",
+  "theme_color": "#080808",
+  "orientation": "portrait",
+  "icons": [
+    {
+      "src": "./launchericon-192x192.png",
+      "sizes": "192x192",
+      "type": "image/png"
+    },
+    {
+      "src": "./launchericon-512x512.png",
+      "sizes": "512x512",
+      "type": "image/png"
+    }
+  ]
 }
